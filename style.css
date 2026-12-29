@@ -763,3 +763,146 @@ footer {
         font-size: 20px;
     }
 }
+
+/* PHASE 6 - PROFESSIONAL CONTACT & NETWORKING */
+
+.contact-container {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contact-label {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.contact-intro {
+    max-width: 680px;
+    margin: 18px auto 40px;
+    color: var(--muted);
+    line-height: 1.9;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    text-align: left;
+    padding: 35px;
+    background: linear-gradient(
+        145deg,
+        rgba(15, 35, 60, 0.96),
+        rgba(8, 18, 35, 0.98)
+    );
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 22px;
+    transition: 0.35s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary);
+    box-shadow: 0 15px 40px rgba(56, 189, 248, 0.12);
+}
+
+.contact-icon {
+    flex-shrink: 0;
+    width: 85px;
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 22px;
+    color: #e0f2fe;
+    font-size: 25px;
+    font-weight: 800;
+    background: linear-gradient(
+        135deg,
+        rgba(56, 189, 248, 0.25),
+        rgba(99, 102, 241, 0.3)
+    );
+    border: 1px solid rgba(56, 189, 248, 0.4);
+}
+
+.contact-details > span {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.contact-details h3 {
+    color: #e0f2fe;
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.contact-details p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 22px;
+}
+
+.collaboration-area {
+    margin-top: 45px;
+}
+
+.collaboration-area h3 {
+    color: #e0f2fe;
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+.collaboration-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.collaboration-tags span {
+    padding: 10px 17px;
+    color: #bae6fd;
+    font-size: 12px;
+    font-weight: 600;
+    background: rgba(56, 189, 248, 0.08);
+    border: 1px solid rgba(56, 189, 248, 0.22);
+    border-radius: 30px;
+    transition: 0.3s ease;
+}
+
+.collaboration-tags span:hover {
+    background: rgba(56, 189, 248, 0.18);
+    border-color: var(--primary);
+    transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+    .contact-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+    }
+
+    .contact-icon {
+        width: 70px;
+        height: 70px;
+        font-size: 22px;
+    }
+
+    .contact-details h3 {
+        font-size: 19px;
+    }
+
+    .collaboration-tags {
+        gap: 9px;
+    }
+}
+
+/* END PHASE 6 */
