@@ -44,7 +44,7 @@
 
             <a href="#projects" class="button">Explore My Projects</a>
             <a href="#about" class="button button-secondary">About Me</a>
-        </div>w
+        </div>
 
         <div class="hero-decoration">DEV</div>
     </section>
@@ -120,14 +120,13 @@ id="about">
     </section>
 
     <section class="section" id="skills">
-    <h2>Technical Skills & Expertise</h2>
+    <h2>Technical Skills &amp; Expertise</h2>
     <p class="section-description">
         Technologies, programming languages, and development tools
         I am learning and applying through continuous practice.
     </p>
 
     <div class="skill-groups">
-
         <div class="skill-category">
             <span class="skill-number">01</span>
             <h3>Programming Languages</h3>
@@ -137,6 +136,13 @@ id="about">
                 <span>Java</span>
                 <span>C</span>
                 <span>C++</span>
+            </div>
+            <div class="skill-level">
+                <span>LEARNING STAGE</span>
+                <strong>Stage 1 — Building foundations</strong>
+                <div class="stage-indicator stage-1" aria-label="Stage 1 of 3">
+                    <i></i><i></i><i></i>
+                </div>
             </div>
         </div>
 
@@ -149,6 +155,13 @@ id="about">
                 <span>CSS3</span>
                 <span>JavaScript</span>
             </div>
+            <div class="skill-level">
+                <span>LEARNING STAGE</span>
+                <strong>Stage 2 — Practical application</strong>
+                <div class="stage-indicator stage-2" aria-label="Stage 2 of 3">
+                    <i></i><i></i><i></i>
+                </div>
+            </div>
         </div>
 
         <div class="skill-category">
@@ -159,10 +172,15 @@ id="about">
                 <span>Git</span>
                 <span>GitHub</span>
             </div>
+            <div class="skill-level">
+                <span>LEARNING STAGE</span>
+                <strong>Stage 3 — Active project practice</strong>
+                <div class="stage-indicator stage-3" aria-label="Stage 3 of 3">
+                    <i></i><i></i><i></i>
+                </div>
+            </div>
         </div>
-
     </div>
-
 </section>
 
 <section class="section" id="development">
@@ -262,9 +280,16 @@ id="about">
             programming experiments and continuous learning.
         </p>
 
-        <div class="project-grid">
+        <div class="project-filters" role="group" aria-label="Filter projects">
+    <button class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+    <button class="filter-btn" data-filter="web" aria-pressed="false">Web Development</button>
+    <button class="filter-btn" data-filter="python" aria-pressed="false">Python</button>
+    <button class="filter-btn" data-filter="java" aria-pressed="false">Java</button>
+</div>
 
-            <article class="project">
+<div class="project-grid">
+
+            <article class="project" data-category="web">
                 <span class="project-status">LIVE PROJECT</span>
                 <h3>Personal Portfolio</h3>
                 <p>
@@ -282,7 +307,7 @@ id="about">
                    rel="noopener noreferrer">View Live Project ↗</a>
             </article>
 
-            <article class="project">
+            <article class="project" data-category="python">
                 <span class="project-status">IN DEVELOPMENT</span>
                 <h3>Python Development</h3>
                 <p>
@@ -300,7 +325,7 @@ id="about">
                    rel="noopener noreferrer">Explore GitHub ↗</a>
             </article>
 
-            <article class="project">
+            <article class="project" data-category="java">
                 <span class="project-status">IN DEVELOPMENT</span>
                 <h3>Java Programming</h3>
                 <p>
@@ -369,6 +394,8 @@ id="about">
     </div>
 </section>
 </main>
+
+<a href="#home" class="back-to-top" aria-label="Back to top" title="Back to top">↑</a>
 
 <footer>
     <p>&copy; <span id="year"></span> My Personal Portfolio.</p>
