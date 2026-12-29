@@ -628,3 +628,138 @@ footer {
         min-height: auto;
     }
 }
+
+/* PHASE 5 - PROFESSIONAL DEVELOPMENT DASHBOARD */
+
+.development-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.development-card {
+    position: relative;
+    padding: 30px;
+    min-height: 220px;
+    background: linear-gradient(
+        145deg,
+        rgba(15, 35, 60, 0.96),
+        rgba(8, 18, 35, 0.98)
+    );
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: 18px;
+    transition: 0.35s ease;
+    overflow: hidden;
+}
+
+.development-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--primary);
+    box-shadow: 0 15px 40px rgba(56, 189, 248, 0.13);
+}
+
+.development-label {
+    display: inline-block;
+    margin-bottom: 22px;
+    color: #38bdf8;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.development-card h3 {
+    color: #e0f2fe;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.development-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.career-roadmap {
+    margin-top: 45px;
+    padding: 35px;
+    background: linear-gradient(
+        145deg,
+        rgba(12, 28, 48, 0.96),
+        rgba(7, 16, 32, 0.98)
+    );
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: 20px;
+}
+
+.career-roadmap > h3 {
+    color: #e0f2fe;
+    font-size: 23px;
+    margin-bottom: 30px;
+}
+
+.roadmap-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    padding: 22px 0;
+    border-bottom: 1px solid rgba(56, 189, 248, 0.13);
+}
+
+.roadmap-item:last-child {
+    border-bottom: none;
+}
+
+.roadmap-item > span {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    color: #38bdf8;
+    font-weight: 800;
+    background: rgba(56, 189, 248, 0.1);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    border-radius: 12px;
+}
+
+.roadmap-item h4 {
+    color: #e0f2fe;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.roadmap-item p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+@media (max-width: 850px) {
+    .development-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .development-card {
+        min-height: auto;
+    }
+
+    .career-roadmap {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .development-card {
+        padding: 23px;
+    }
+
+    .roadmap-item {
+        gap: 15px;
+    }
+
+    .career-roadmap > h3 {
+        font-size: 20px;
+    }
+}
