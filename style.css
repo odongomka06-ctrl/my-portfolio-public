@@ -1529,3 +1529,208 @@ footer {
         animation: none;
     }
 }
+
+/* Phase 8.4: Premium Theme Switcher */
+
+.theme-control {
+    display: flex;
+    align-items: center;
+}
+
+.theme-toggle {
+    display: inline-flex;
+    width: 42px;
+    height: 42px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(56, 189, 248, 0.45);
+    border-radius: 50%;
+    background: rgba(30, 41, 59, 0.75);
+    color: #7dd3fc;
+    font-size: 1.25rem;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.theme-toggle:hover {
+    transform: rotate(20deg) scale(1.08);
+    background: rgba(56, 189, 248, 0.15);
+    box-shadow: 0 0 18px rgba(56, 189, 248, 0.2);
+}
+
+.theme-toggle:focus-visible {
+    outline: 2px solid #7dd3fc;
+    outline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+    .theme-control {
+        justify-content: center;
+        margin-top: 8px;
+    }
+}
+
+/* Phase 8.4: Complete Light Theme */
+
+html[data-theme="light"] {
+    --background: #f1f5f9;
+    --surface: #ffffff;
+    --surface-light: #e8eef6;
+    --primary: #0284c7;
+    --secondary: #4f46e5;
+    --text: #172033;
+    --muted: #526176;
+    --border: rgba(51, 65, 85, 0.16);
+}
+
+html[data-theme="light"] body {
+    background: var(--background);
+    color: var(--text);
+    transition: background 0.35s ease, color 0.35s ease;
+}
+
+html[data-theme="light"] .navbar {
+    background: rgba(248, 250, 252, 0.94);
+}
+
+html[data-theme="light"] .logo span {
+    color: #172033;
+}
+
+html[data-theme="light"] .menu-toggle {
+    color: #172033;
+}
+
+html[data-theme="light"] .hero {
+    background: radial-gradient(circle at 50% 45%, rgba(56, 189, 248, 0.13), transparent 50%);
+}
+
+html[data-theme="light"] .hero-decoration {
+    color: rgba(2, 132, 199, 0.06);
+}
+
+html[data-theme="light"] .section {
+    background: linear-gradient(145deg, #ffffff, #f8fafc);
+    box-shadow: 0 10px 35px rgba(15, 23, 42, 0.06);
+}
+
+html[data-theme="light"] .section h2,
+html[data-theme="light"] .skill-category h3,
+html[data-theme="light"] .about-card h3,
+html[data-theme="light"] .development-card h3,
+html[data-theme="light"] .career-roadmap > h3,
+html[data-theme="light"] .roadmap-item h4,
+html[data-theme="light"] .contact-details h3,
+html[data-theme="light"] .collaboration-area h3 {
+    color: #172033;
+}
+
+html[data-theme="light"] .skill-category,
+html[data-theme="light"] .about-card,
+html[data-theme="light"] .development-card,
+html[data-theme="light"] .contact-card {
+    background: linear-gradient(145deg, #ffffff, #f1f5f9);
+    border-color: rgba(2, 132, 199, 0.2);
+}
+
+html[data-theme="light"] .career-roadmap {
+    background: linear-gradient(145deg, #ffffff, #eef4fa);
+    border-color: rgba(2, 132, 199, 0.2);
+}
+
+html[data-theme="light"] .project {
+    background: #ffffff;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.05);
+}
+
+html[data-theme="light"] .project h3 {
+    color: #0369a1;
+}
+
+html[data-theme="light"] .skills span,
+html[data-theme="light"] .skill-badges span,
+html[data-theme="light"] .collaboration-tags span {
+    color: #075985;
+    background: rgba(14, 165, 233, 0.08);
+}
+
+html[data-theme="light"] .contact-details h3 {
+    color: #172033;
+}
+
+html[data-theme="light"] .technology-explorer {
+    background: linear-gradient(145deg, #ffffff, #f1f5f9);
+    border-color: rgba(2, 132, 199, 0.2);
+}
+
+html[data-theme="light"] .explorer-heading h3,
+html[data-theme="light"] .technology-details h4 {
+    color: #172033;
+}
+
+html[data-theme="light"] .technology-btn {
+    background: #e8eef6;
+    color: #334155;
+    border-color: rgba(2, 132, 199, 0.2);
+}
+
+html[data-theme="light"] .technology-btn.active {
+    background: linear-gradient(135deg, #1d4ed8, #0369a1);
+    color: #ffffff;
+}
+
+html[data-theme="light"] .technology-details {
+    background: #e8eef6;
+}
+
+html[data-theme="light"] .technology-details p {
+    color: #334155;
+}
+
+html[data-theme="light"] .live-dashboard {
+    background: rgba(255, 255, 255, 0.85);
+    border-color: rgba(2, 132, 199, 0.25);
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.07);
+}
+
+html[data-theme="light"] #digitalDate {
+    color: #526176;
+}
+
+html[data-theme="light"] .loading-screen {
+    background: #f1f5f9;
+}
+
+html[data-theme="light"] .loader-content h2 {
+    color: #172033;
+}
+
+html[data-theme="light"] .loader-content small {
+    color: #526176;
+}
+
+html[data-theme="light"] .loader-track {
+    background: rgba(51, 65, 85, 0.15);
+}
+
+html[data-theme="light"] footer {
+    color: #526176;
+}
+
+html[data-theme="light"] .theme-toggle {
+    background: #e0f2fe;
+    color: #0369a1;
+    border-color: #7dd3fc;
+}
+
+html[data-theme="dark"] body,
+html[data-theme="light"] body {
+    transition: background 0.35s ease, color 0.35s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html[data-theme="dark"] body,
+    html[data-theme="light"] body {
+        transition: none;
+    }
+}
