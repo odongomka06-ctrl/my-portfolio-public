@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://odongomka06-ctrl.github.io/my-portfolio-public/sitemap.xml

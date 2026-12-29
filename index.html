@@ -6,12 +6,59 @@
     <meta name="description" content="Explore my developer portfolio, programming skills, technical projects, and software development journey.">
     <title>Developer Portfolio | Programming and Projects</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Developer Portfolio | Programming and Projects">
     <meta property="og:description" content="Explore my developer portfolio, programming skills, technical projects, and software development journey.">
     <meta property="og:url" content="https://odongomka06-ctrl.github.io/my-portfolio-public/">
     <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Developer Portfolio | Programming and Projects">
+    <meta name="twitter:description" content="Explore my developer portfolio, programming skills, technical projects, and software development journey.">
+    <meta name="author" content="Odongo Emmanuel">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://odongomka06-ctrl.github.io/my-portfolio-public/">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://odongomka06-ctrl.github.io/my-portfolio-public/#person",
+          "name": "Odongo Emmanuel",
+          "url": "https://odongomka06-ctrl.github.io/my-portfolio-public/",
+          "jobTitle": "Aspiring Software Developer",
+          "description": "A technology enthusiast and Diploma in Medical Radiography student developing skills in programming and software development.",
+          "sameAs": [
+            "https://github.com/odongomka06-ctrl"
+          ],
+          "knowsAbout": [
+            "Software Development",
+            "Python",
+            "Java",
+            "C",
+            "C++",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Medical Radiography"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://odongomka06-ctrl.github.io/my-portfolio-public/#website",
+          "url": "https://odongomka06-ctrl.github.io/my-portfolio-public/",
+          "name": "Odongo Emmanuel | Developer Portfolio",
+          "description": "Developer portfolio showcasing programming skills, technical projects and software development progress.",
+          "author": {
+            "@id": "https://odongomka06-ctrl.github.io/my-portfolio-public/#person"
+          }
+        }
+      ]
+    }
+    </script>
 </head>
 <body>
 
@@ -26,10 +73,14 @@
 </div>
 
 
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
 <header>
-    <nav class="navbar">
-        <a href="#" class="logo">PORTFOLIO<span>.</span></a>
-        <button class="menu-toggle" id="menuToggle">☰</button>
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="#home" class="logo">PORTFOLIO<span>.</span></a>
+        <button type="button" class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation menu" aria-controls="navLinks"
+        aria-expanded="false">☰</button>
 
         <ul class="nav-links" id="navLinks">
             <li><a href="#home">Home</a></li>
@@ -48,7 +99,7 @@
     </nav>
 </header>
 
-<main>
+<main id="main-content">
     <section class="hero" id="home">
         <div class="hero-content">
             <p class="intro">SOFTWARE DEVELOPMENT | PROGRAMMING | INNOVATION</p>
