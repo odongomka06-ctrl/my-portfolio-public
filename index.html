@@ -15,6 +15,17 @@
 </head>
 <body>
 
+<div class="loading-screen" id="loadingScreen">
+    <div class="loader-content">
+        <div class="loader-logo">OE<span>.</span></div>
+        <h2>ODONGO EMMANUEL</h2>
+        <p>SOFTWARE DEVELOPMENT &amp; INNOVATION</p>
+        <div class="loader-track"><span></span></div>
+        <small>INITIALIZING EXPERIENCE...</small>
+    </div>
+</div>
+
+
 <header>
     <nav class="navbar">
         <a href="#" class="logo">PORTFOLIO<span>.</span></a>
@@ -37,6 +48,12 @@
             <p class="intro">SOFTWARE DEVELOPMENT | PROGRAMMING | INNOVATION</p>
             <h1>Engineering Ideas Into <span>Digital Experiences.</span></h1>
             <h2 class="typing-line">I am a <span id="typingText"></span><span class="typing-cursor">|</span></h2>
+
+            <div class="live-dashboard">
+                <p id="dynamicGreeting">WELCOME</p>
+                <div id="digitalClock">00:00:00</div>
+                <p id="digitalDate">Loading date...</p>
+            </div>
 
             <p class="description">
                 I am passionate about programming, software engineering and modern computing. I enjoy exploring technologies, developing practical skills and transforming ideas into digital solutions.
@@ -179,6 +196,33 @@ id="about">
                     <i></i><i></i><i></i>
                 </div>
             </div>
+        </div>
+    </div>
+
+    <div class="technology-explorer">
+        <div class="explorer-heading">
+            <span>INTERACTIVE TECHNOLOGY ECOSYSTEM</span>
+            <h3>Explore My Technology Stack</h3>
+            <p>Select a technology to discover its role in my development journey.</p>
+        </div>
+
+        <div class="technology-grid">
+            <button class="technology-btn active" data-tech="python">Python</button>
+            <button class="technology-btn" data-tech="java">Java</button>
+            <button class="technology-btn" data-tech="c">C</button>
+            <button class="technology-btn" data-tech="cpp">C++</button>
+            <button class="technology-btn" data-tech="html">HTML5</button>
+            <button class="technology-btn" data-tech="css">CSS3</button>
+            <button class="technology-btn" data-tech="javascript">JavaScript</button>
+            <button class="technology-btn" data-tech="git">Git</button>
+            <button class="technology-btn" data-tech="github">GitHub</button>
+            <button class="technology-btn" data-tech="termux">Termux</button>
+        </div>
+
+        <div class="technology-details" aria-live="polite">
+            <span id="technologyLabel">PROGRAMMING LANGUAGE</span>
+            <h4 id="technologyName">Python</h4>
+            <p id="technologyDescription">Exploring Python programming, logical thinking, problem-solving and automation.</p>
         </div>
     </div>
 </section>

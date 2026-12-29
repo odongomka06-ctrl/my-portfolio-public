@@ -158,3 +158,166 @@ if (backToTopButton) {
         backToTopButton.classList.toggle("visible", window.scrollY > 450);
     }, { passive: true });
 }
+
+// Phase 8.1: Premium Loading Screen Controller
+const loadingScreen = document.getElementById("loadingScreen");
+
+const hideLoadingScreen = function () {
+    window.setTimeout(function () {
+        if (loadingScreen) {
+            loadingScreen.classList.add("hidden");
+        }
+    }, 700);
+};
+
+if (document.readyState === "complete") {
+    hideLoadingScreen();
+} else {
+    window.addEventListener("load", hideLoadingScreen, { once: true });
+}
+
+
+// Phase 8.2: Live Clock and Dynamic Greeting
+
+const digitalClock = document.getElementById("digitalClock");
+const digitalDate = document.getElementById("digitalDate");
+const dynamicGreeting = document.getElementById("dynamicGreeting");
+
+function updateLiveDashboard() {
+    const now = new Date();
+
+    const timeOptions = {
+        timeZone: "Africa/Kampala",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: false
+    };
+
+    const dateOptions = {
+        timeZone: "Africa/Kampala",
+        weekday: "long",
+        year: "numeric",
+        month: "long",
+        day: "numeric"
+    };
+
+    const kampalaHour = Number(
+        new Intl.DateTimeFormat("en-GB", {
+            timeZone: "Africa/Kampala",
+            hour: "2-digit",
+            hourCycle: "h23"
+        }).format(now)
+    );
+
+    if (digitalClock) {
+        digitalClock.textContent =
+            new Intl.DateTimeFormat("en-GB", timeOptions).format(now);
+    }
+
+    if (digitalDate) {
+        digitalDate.textContent =
+            new Intl.DateTimeFormat("en-GB", dateOptions).format(now);
+    }
+
+    if (dynamicGreeting) {
+        let greeting = "GOOD EVENING";
+
+        if (kampalaHour < 12) {
+            greeting = "GOOD MORNING";
+        } else if (kampalaHour < 17) {
+            greeting = "GOOD AFTERNOON";
+        }
+
+        dynamicGreeting.textContent = greeting;
+    }
+}
+
+updateLiveDashboard();
+window.setInterval(updateLiveDashboard, 1000);
+
+
+// Phase 8.3: Interactive Technology Explorer
+
+const technologyData = {
+    python: {
+        name: "Python",
+        category: "PROGRAMMING LANGUAGE",
+        description: "Exploring Python programming, logical thinking, problem-solving and automation."
+    },
+    java: {
+        name: "Java",
+        category: "OBJECT-ORIENTED PROGRAMMING",
+        description: "Learning Java syntax, object-oriented programming principles and application development."
+    },
+    c: {
+        name: "C",
+        category: "SYSTEMS PROGRAMMING",
+        description: "Studying programming fundamentals, memory concepts and low-level computer operations."
+    },
+    cpp: {
+        name: "C++",
+        category: "GENERAL-PURPOSE PROGRAMMING",
+        description: "Exploring object-oriented programming, structured development and performance-oriented applications."
+    },
+    html: {
+        name: "HTML5",
+        category: "WEB STRUCTURE",
+        description: "Building structured web pages using modern HTML elements and semantic markup."
+    },
+    css: {
+        name: "CSS3",
+        category: "WEB DESIGN",
+        description: "Creating responsive layouts, visual effects, animations and polished user interfaces."
+    },
+    javascript: {
+        name: "JavaScript",
+        category: "WEB INTERACTIVITY",
+        description: "Developing interactive web features, dynamic content and browser-based functionality."
+    },
+    git: {
+        name: "Git",
+        category: "VERSION CONTROL",
+        description: "Tracking code changes, managing development history and maintaining project versions."
+    },
+    github: {
+        name: "GitHub",
+        category: "CODE HOSTING & COLLABORATION",
+        description: "Hosting repositories, managing projects and publishing development work."
+    },
+    termux: {
+        name: "Termux",
+        category: "ANDROID DEVELOPMENT ENVIRONMENT",
+        description: "Using a Linux-like terminal environment on Android for programming, command-line tools and development."
+    }
+};
+
+const technologyButtons = document.querySelectorAll(".technology-btn");
+const technologyLabel = document.getElementById("technologyLabel");
+const technologyName = document.getElementById("technologyName");
+const technologyDescription = document.getElementById("technologyDescription");
+
+technologyButtons.forEach(function (button) {
+    button.addEventListener("click", function () {
+        const selectedTechnology = technologyData[button.dataset.tech];
+
+        if (!selectedTechnology) return;
+
+        technologyButtons.forEach(function (item) {
+            item.classList.remove("active");
+            item.setAttribute("aria-pressed", "false");
+        });
+
+        button.classList.add("active");
+        button.setAttribute("aria-pressed", "true");
+
+        technologyLabel.textContent = selectedTechnology.category;
+        technologyName.textContent = selectedTechnology.name;
+        technologyDescription.textContent = selectedTechnology.description;
+    });
+
+    button.setAttribute(
+        "aria-pressed",
+        button.classList.contains("active") ? "true" : "false"
+    );
+});
