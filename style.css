@@ -568,3 +568,63 @@ footer {
     }
 }
 
+/* Phase 4 - Professional About Profile */
+
+.about-highlights {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.about-card {
+    position: relative;
+    padding: 25px;
+    min-height: 235px;
+    background: linear-gradient(
+        145deg,
+        rgba(15, 35, 60, 0.95),
+        rgba(8, 18, 35, 0.98)
+    );
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: 16px;
+    transition: 0.35s ease;
+    overflow: hidden;
+}
+
+.about-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--primary);
+    box-shadow: 0 12px 35px rgba(56, 189, 248, 0.12);
+}
+
+.about-card-number {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #38bdf8;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.about-card h3 {
+    color: #e0f2fe;
+    font-size: 17px;
+    margin-bottom: 14px;
+}
+
+.about-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+@media (max-width: 850px) {
+    .about-highlights {
+        grid-template-columns: 1fr;
+    }
+
+    .about-card {
+        min-height: auto;
+    }
+}
